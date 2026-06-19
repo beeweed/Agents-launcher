@@ -1,0 +1,7 @@
+{
+  "name": "opencode-e2b-runner",
+  "private": true,
+  "scripts": {
+    "build:local": "cd frontend && bun run build"
+  }
+}
